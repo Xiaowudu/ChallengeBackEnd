@@ -1,0 +1,6 @@
+@ChallengeAPI_HostAddress = http://localhost:5037
+
+GET {{ChallengeAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
